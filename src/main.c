@@ -1,8 +1,14 @@
 #include <stdio.h>
 
+#include "matriz.h"
+
 int main(void) {   
     
-    printf("Hello World!\n");
+    Matrix* matrix = matrixGenerate(4,4);
+
+    matrixPrint(matrix);
+
+    matrixFree(matrix);
 
     return 0;
 }

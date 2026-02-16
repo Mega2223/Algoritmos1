@@ -1,3 +1,5 @@
+#include <stdlib.h>
+
 #ifndef MATRIZ_H
 #define MATRIZ_H
 
@@ -6,13 +8,15 @@ typedef struct Matrix{
     double** data;
 } Matrix;
 
-Matrix* matrixGenerate(int rows, int cols);
+Matrix *matrixGenerate(int rows, int cols);
+
+Matrix *matrixGenerateAndSet(int rows, int cols, double** data);
 
 void matrixFree(Matrix* matrix);
 
 void matrixMultiplyByScalar(Matrix* matrix, double scalar);
 
-void matrixAdd(Matrix* matrix, Matrix* addValue);
+void matrixAdd(Matrix* matrix, Matrix* value);
 
 void matrixPrint(Matrix* matrix);
 
